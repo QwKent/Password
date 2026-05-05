@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хэширование</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="main-content">
+            <div class="container">
+                <h1>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5">
+                        <path d="M4 4h16v16H4z" />
+                        <path d="M8 8h8v8H8z" />
+                        <path d="M12 12v4" />
+                        <path d="M12 8V4" />
+                        <path d="M8 12h8" />
+                    </svg>
+                    Хэширование
+                </h1>
+                <div class="sub">MD5, SHA1, SHA256, SHA512</div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8e8ea8" stroke-width="1.8">
+                            <path d="M4 7h16M4 12h16M4 17h10" />
+                        </svg>
+                        Текст
+                    </div>
+                    <textarea id="hashInput" rows="4" placeholder="Введите текст..."></textarea>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8e8ea8" stroke-width="1.8">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                        </svg>
+                        Алгоритм
+                    </div>
+                    <div class="check-group">
+                        <label class="check-item"><input type="radio" name="algo" value="md5" checked> MD5</label>
+                        <label class="check-item"><input type="radio" name="algo" value="sha1"> SHA1</label>
+                        <label class="check-item"><input type="radio" name="algo" value="sha256"> SHA256</label>
+                        <label class="check-item"><input type="radio" name="algo" value="sha512"> SHA512</label>
+                    </div>
+                </div>
+
+                <button class="generate-btn" id="hashBtn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M4 4h16v16H4z" />
+                        <path d="M8 8h8v8H8z" />
+                        <path d="M12 12v4" />
+                        <path d="M12 8V4" />
+                    </svg>
+                    Вычислить хэш
+                </button>
+
+                <div class="section">
+                    <div class="section-title">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8e8ea8" stroke-width="1.8">
+                            <circle cx="12" cy="12" r="3" />
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H5.78a1.65 1.65 0 0 0-1.51 1 1.65 1.65 0 0 0 .33 1.82l.04.04A10 10 0 0 0 12 17.66a10 10 0 0 0 6.36-2.62l.04-.04z" />
+                        </svg>
+                        Хэш
+                    </div>
+                    <div class="password-box">
+                        <input type="text" id="hashResult" readonly>
+                        <button class="copy-btn" id="copyHashBtn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                            </svg>
+                            Копировать
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" data-page="password">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="5" y="11" width="14" height="10" rx="2" />
+                    <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+                    <circle cx="12" cy="16" r="1.5" />
+                </svg>
+            </button>
+            <button class="nav-btn" data-page="crypto">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                    <path d="M8 12h8" />
+                    <circle cx="12" cy="12" r="2" />
+                </svg>
+            </button>
+            <button class="nav-btn" data-page="hash">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M4 4h16v16H4z" />
+                    <path d="M8 8h8v8H8z" />
+                    <path d="M12 12v4" />
+                    <path d="M12 8V4" />
+                    <path d="M8 12h8" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
